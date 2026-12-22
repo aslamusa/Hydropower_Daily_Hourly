@@ -14,8 +14,6 @@ authors:
   - family-names: "Aydin"
     given-names: "Hakan"
     orcid: "https://orcid.org/0000-0002-4057-3693"
-  - family-names: "Oden"
-    given-names: "Mehmet Ali"
 repository-code: "https://github.com/aslamusa/Hydropower_Daily_Hourly"
 license: MIT
 preferred-citation:
@@ -30,7 +28,5 @@ preferred-citation:
       given-names: "Musa"
     - family-names: "Aydin"
       given-names: "Hakan"
-    - family-names: "Oden"
-      given-names: "Mehmet Ali"
   journal: "Biomimetics"
   year: 2026
