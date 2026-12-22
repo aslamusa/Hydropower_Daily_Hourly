@@ -1,6 +1,6 @@
 # Hydropower_Daily_Hourly
 
-Code for the paper "Hourly and Day-Ahead Hydropower Forecasting at a Run-of-River Plant: A Leakage-Controlled Comparison of Machine Learning Models and Nature-Inspired Hyper-Parameter Tuning" (Erdoğan, Akyazı, Aslan, Aydin, Oden; Biomimetics, 2026; DOI to be added). The paper forecasts the hourly production of the Arca plant (16.35 MW, Eastern Black Sea region, Türkiye) for the 24 hours of the next day, issued at 00:00. It compares eight models, tunes them with the grey wolf optimiser and six other search methods, and measures the effect of data leakage. The repository has the main script, the tuned settings and the result tables behind the paper.
+Code for the paper "Hourly and Day-Ahead Hydropower Forecasting at a Run-of-River Plant: A Leakage-Controlled Comparison of Machine Learning Models and Nature-Inspired Hyper-Parameter Tuning" (Erdoğan, Akyazı, Aslan, Aydin; Biomimetics, 2026; DOI to be added). The paper forecasts the hourly production of the Arca plant (16.35 MW, Eastern Black Sea region, Türkiye) for the 24 hours of the next day, issued at 00:00. It compares eight models, tunes them with the grey wolf optimiser and six other search methods, and measures the effect of data leakage. The repository has the main script, the tuned settings and the result tables behind the paper.
 
 ## Layout
 
