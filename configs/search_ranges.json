@@ -1,0 +1,139 @@
+{
+ "note": "Search ranges as in hydropower_forecast.py (BOUNDS, DEEP_COMMON, DEEP_SPEC). Learning rates and the ridge penalty are searched as log10 values; the ranges below are the log10 limits where marked.",
+ "ridge": {
+  "log10_alpha": [
+   -3.0,
+   4.0
+  ]
+ },
+ "rf": {
+  "min_samples_leaf": [
+   1,
+   40
+  ],
+  "max_features": [
+   0.2,
+   1.0
+  ],
+  "max_samples": [
+   0.2,
+   0.9
+  ]
+ },
+ "lightgbm_and_hurdle_stages": {
+  "n_estimators": [
+   100,
+   1000
+  ],
+  "log10_learning_rate": [
+   -2.5,
+   -0.7
+  ],
+  "num_leaves": [
+   4,
+   256
+  ],
+  "min_child_samples": [
+   5,
+   400
+  ],
+  "subsample": [
+   0.2,
+   1.0
+  ],
+  "colsample_bytree": [
+   0.2,
+   1.0
+  ],
+  "reg_lambda": [
+   0.0,
+   100.0
+  ]
+ },
+ "xgboost": {
+  "n_estimators": [
+   100,
+   1000
+  ],
+  "log10_learning_rate": [
+   -2.5,
+   -0.7
+  ],
+  "max_depth": [
+   2,
+   10
+  ],
+  "min_child_weight": [
+   1,
+   100
+  ],
+  "subsample": [
+   0.2,
+   1.0
+  ],
+  "colsample_bytree": [
+   0.2,
+   1.0
+  ],
+  "reg_lambda": [
+   0.0,
+   100.0
+  ]
+ },
+ "cnn_gru": {
+  "layers": [
+   1,
+   4
+  ],
+  "width": [
+   16,
+   128
+  ],
+  "dropout": [
+   0.0,
+   0.5
+  ],
+  "log10_learning_rate": [
+   -3.5,
+   -2.3
+  ],
+  "lookback_days": [
+   2,
+   14
+  ],
+  "kernel": [
+   2,
+   7
+  ]
+ },
+ "nhits": {
+  "blocks": [
+   1,
+   4
+  ],
+  "width": [
+   16,
+   128
+  ],
+  "dropout": [
+   0.0,
+   0.5
+  ],
+  "log10_learning_rate": [
+   -3.5,
+   -2.3
+  ],
+  "lookback_days": [
+   2,
+   14
+  ],
+  "pooling_base": [
+   1,
+   4
+  ],
+  "knot_set": [
+   0,
+   2
+  ]
+ }
+}

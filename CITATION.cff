@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite the paper."
+title: "Code for: Hourly and Day-Ahead Hydropower Forecasting at a Run-of-River Plant"
+type: software
+authors:
+  - family-names: "Erdoğan"
+    given-names: "Yaşar Volkan"
+  - family-names: "Akyazı"
+    given-names: "Ömür"
+    orcid: "https://orcid.org/0000-0001-6266-2323"
+  - family-names: "Aslan"
+    given-names: "Musa"
+    orcid: "https://orcid.org/0000-0003-1659-5048"
+  - family-names: "Aydin"
+    given-names: "Hakan"
+    orcid: "https://orcid.org/0000-0002-4057-3693"
+  - family-names: "Oden"
+    given-names: "Mehmet Ali"
+repository-code: "https://github.com/aslamusa/Hydropower_Daily_Hourly"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Hourly and Day-Ahead Hydropower Forecasting at a Run-of-River Plant: A Leakage-Controlled Comparison of Machine Learning Models and Nature-Inspired Hyper-Parameter Tuning"
+  authors:
+    - family-names: "Erdoğan"
+      given-names: "Yaşar Volkan"
+    - family-names: "Akyazı"
+      given-names: "Ömür"
+    - family-names: "Aslan"
+      given-names: "Musa"
+    - family-names: "Aydin"
+      given-names: "Hakan"
+    - family-names: "Oden"
+      given-names: "Mehmet Ali"
+  journal: "Biomimetics"
+  year: 2026

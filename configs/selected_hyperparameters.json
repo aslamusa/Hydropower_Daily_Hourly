@@ -1,0 +1,238 @@
+{
+ "note": "Median of the nine searches (3 test years x 3 search seeds) of scenario S2, in the parameter names used by hydropower_forecast.py. Tree models, ridge and rf come from the S2 GWO searches; cnn_gru and nhits are the median of the S3 searches (30 candidates each) whose settings the paper carried over to S2. These are the values behind the hyper-parameter tables of the paper; each individual run used its own search result, not the median.",
+ "median": {
+  "ridge": {
+   "alpha": 93.0319370399942
+  },
+  "rf": {
+   "msl": 21,
+   "mf": 0.669626714781382,
+   "ms": 0.36842759954795506
+  },
+  "lgbm": {
+   "n_estimators": 778,
+   "learning_rate": 0.01352274596933843,
+   "num_leaves": 143,
+   "min_child_samples": 197,
+   "subsample": 0.37943103285713115,
+   "colsample_bytree": 0.9366642450819773,
+   "reg_lambda": 74.7474764059924
+  },
+  "hurA": {
+   "n_estimators": 582,
+   "learning_rate": 0.028541132013451213,
+   "num_leaves": 181,
+   "min_child_samples": 261,
+   "subsample": 0.5703304181694485,
+   "colsample_bytree": 0.6776175330038307,
+   "reg_lambda": 71.59171293615425
+  },
+  "hurB": {
+   "n_estimators": 739,
+   "learning_rate": 0.015694248267773256,
+   "num_leaves": 154,
+   "min_child_samples": 203,
+   "subsample": 0.45671234245903936,
+   "colsample_bytree": 0.6340169235276517,
+   "reg_lambda": 53.15411373616306
+  }
+ },
+ "range_over_nine_searches": {
+  "ridge": {
+   "alpha": [
+    0.001,
+    296.52970927437974
+   ]
+  },
+  "rf": {
+   "msl": [
+    7,
+    40
+   ],
+   "mf": [
+    0.2521095390667944,
+    0.8616057757100727
+   ],
+   "ms": [
+    0.2,
+    0.7692970341299622
+   ]
+  },
+  "lgbm": {
+   "n_estimators": [
+    341,
+    982
+   ],
+   "learning_rate": [
+    0.010934665577022962,
+    0.02664550244174069
+   ],
+   "num_leaves": [
+    85,
+    256
+   ],
+   "min_child_samples": [
+    118,
+    400
+   ],
+   "subsample": [
+    0.21762484523014491,
+    0.585788350039456
+   ],
+   "colsample_bytree": [
+    0.5022344979358185,
+    1.0
+   ],
+   "reg_lambda": [
+    6.3831817374870985,
+    93.02607654279927
+   ]
+  },
+  "hurA": {
+   "n_estimators": [
+    361,
+    731
+   ],
+   "learning_rate": [
+    0.01837782064731602,
+    0.04221644660264598
+   ],
+   "num_leaves": [
+    101,
+    256
+   ],
+   "min_child_samples": [
+    70,
+    400
+   ],
+   "subsample": [
+    0.3354659644270018,
+    0.7824937657101622
+   ],
+   "colsample_bytree": [
+    0.4147298147210106,
+    0.9665684816996899
+   ],
+   "reg_lambda": [
+    36.489162733592444,
+    100.0
+   ]
+  },
+  "hurB": {
+   "n_estimators": [
+    350,
+    1000
+   ],
+   "learning_rate": [
+    0.009541689338148206,
+    0.04419213774763623
+   ],
+   "num_leaves": [
+    101,
+    228
+   ],
+   "min_child_samples": [
+    32,
+    305
+   ],
+   "subsample": [
+    0.2283330310406432,
+    0.8679381223944637
+   ],
+   "colsample_bytree": [
+    0.4669603075980266,
+    0.9804978813094047
+   ],
+   "reg_lambda": [
+    19.862196939003514,
+    90.69128263729671
+   ]
+  }
+ },
+ "median_deep": {
+  "cnn_gru": {
+   "nl": 3,
+   "w": 53,
+   "drop": 0.25203111047226306,
+   "lr": 0.0033191152042800123,
+   "Ld": 8,
+   "k": 5
+  },
+  "nhits": {
+   "nl": 3,
+   "w": 73,
+   "drop": 0.4026737806876762,
+   "lr": 0.0026837008139705167,
+   "Ld": 3,
+   "pool": 3,
+   "dens": 2
+  }
+ },
+ "range_deep": {
+  "cnn_gru": {
+   "nl": [
+    1.0,
+    4.0
+   ],
+   "w": [
+    19.0,
+    128.0
+   ],
+   "drop": [
+    0.0,
+    0.4867171837579563
+   ],
+   "lr": [
+    0.0012760156388807711,
+    0.005011872336272725
+   ],
+   "Ld": [
+    4.0,
+    13.0
+   ],
+   "k": [
+    3.0,
+    6.0
+   ]
+  },
+  "nhits": {
+   "nl": [
+    2.0,
+    4.0
+   ],
+   "w": [
+    41.0,
+    128.0
+   ],
+   "drop": [
+    0.15862839395012332,
+    0.45986831142625356
+   ],
+   "lr": [
+    0.0005326859060777897,
+    0.005011872336272725
+   ],
+   "Ld": [
+    2.0,
+    6.0
+   ],
+   "pool": [
+    1.0,
+    4.0
+   ],
+   "dens": [
+    1.0,
+    2.0
+   ]
+  }
+ },
+ "names": {
+  "lgbm": "n_estimators, learning_rate, num_leaves, min_child_samples (min samples per leaf), subsample, colsample_bytree, reg_lambda",
+  "hurA": "same as lgbm (classifier)",
+  "hurB": "same as lgbm (regressor, positive hours only)",
+  "rf": "msl = min_samples_leaf, mf = share of features per split, ms = share of rows per tree",
+  "ridge": "alpha = penalty",
+  "cnn_gru": "nl layers, w width, drop dropout, lr learning rate, Ld look-back days, k kernel",
+  "nhits": "nl blocks, w width, drop, lr, Ld look-back days, pool pooling base, dens knot set"
+ }
+}

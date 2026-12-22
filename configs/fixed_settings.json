@@ -1,0 +1,56 @@
+{
+  "note": "Fixed settings of the experiments in the paper. The values are also the defaults of hydropower_forecast.py.",
+  "data": {
+    "period": "2019-01-01 to 2025-12-31 (weather and discharge end on 2025-12-14)",
+    "usable_rows": 60241,
+    "rows_dropped_at_start": 719,
+    "prediction_clip_MWh_per_h": [0, 17],
+    "installed_capacity_MW": 16.35
+  },
+  "validation": {
+    "type": "expanding window",
+    "test_years": [2023, 2024, 2025],
+    "test_rows": [8760, 8784, 8352],
+    "tuning_window_days": 365,
+    "tuning_blocks": 3,
+    "tuning_blocks_note": "the last 365 days before the test year are cut into 3 consecutive blocks; each block is predicted by a model trained on everything before it; the score is the mean of the 3 block scores",
+    "final_fit": "train + tuning window"
+  },
+  "scenarios": {
+    "S1": {"features": 33, "content": "calendar 5 + weather 21 + lagged discharge 5 + same-day discharge 2"},
+    "S2": {"features": 44, "content": "calendar 5 + weather 21 + lagged discharge 5 + production history 13 (main scenario)"},
+    "S3": {"features": 46, "content": "calendar 5 + weather 21 + lagged discharge 5 + same-day discharge 2 + production history 13"}
+  },
+  "tuning": {
+    "evaluations_per_search": 54,
+    "population": 6,
+    "iterations_after_initial_population": 8,
+    "search_seeds": [42, 43, 44],
+    "shared_start": "the six initial points are the first draw of numpy default_rng(seed).uniform over the ranges; all methods start from them",
+    "gwo_woa_coefficient_a": "2 - 2t/8",
+    "pso": {"w": 0.7, "c1": 1.5, "c2": 1.5},
+    "de": {"F": 0.6, "CR": 0.8},
+    "tpe": "Optuna TPESampler, n_startup_trials 6",
+    "cmaes": "Optuna CmaEsSampler, popsize 6, six start points registered as trials, x0 = best of them, default sigma0",
+    "woa": {"b": 1.0},
+    "random_forest_trees": {"during_search": 40, "final_fit": 300},
+    "model_seed": 42
+  },
+  "hurdle": {
+    "label_threshold_MWh": 0.1,
+    "forecast": "P(y > 0.1) * E[y | y > 0.1]",
+    "classifier_score": "log-loss",
+    "regressor_score": "RMSE on producing hours"
+  },
+  "networks": {
+    "network_seeds": 3,
+    "max_epochs": 60,
+    "early_stopping_patience": 10,
+    "search_epochs_script": 25,
+    "search_patience_script": 3,
+    "search_epochs_paper": 30,
+    "search_patience_paper": 6,
+    "residual_gru": {"hidden": 64, "dropout": 0.1, "lr": 0.002, "window_hours": 168, "epochs": 25}
+  },
+  "bootstrap": {"block_days": 7, "resamples": 2000, "seed": 2026, "interval": "95% percentile range of the paired RMSE differences"}
+}
