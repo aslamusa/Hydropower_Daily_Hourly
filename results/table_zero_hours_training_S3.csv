@@ -1,0 +1,5 @@
+setup,R2,RMSE,MAE
+"A: train on all hours, test on all hours",0.7996,1.9593,1.2945
+"B: train on all hours, test on producing hours only",0.7622,1.8144,1.2245
+C: train and test on producing hours only,0.788,1.7013,1.0672
+"D: train on producing hours only, test on all hours",0.6628,2.5651,1.8052
